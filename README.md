@@ -33,9 +33,9 @@
 ```yaml
 name: Wali
 role: CSE Undergrad @ UIU
-focus: Web Development, UI/UX Design, Databases
-currently_learning: JavaScript (JS)
-currently_building: Banking Management System
+focus: AI/ML
+currently_learning: AI/ML
+currently_building: Game,Agrivault
 fun_fact: My code works and honestly even I don't know why!
 ```
 

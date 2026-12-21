@@ -9,6 +9,7 @@
 
 <p></p>
 <p>
+<a href="https://wali-00.github.io/web-portfolio/"><img src="https://img.shields.io/badge/Portfolio-00C9A7?style=for-the-badge&logo=threedotjs&logoColor=11212F" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/wali-ullah-7a4985378"><img src="https://img.shields.io/badge/LinkedIn-11212F?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwQzlBNyIgZD0iTTIgOGg0LjV2MTRIMnpNNC4yNSAxLjVhMi41IDIuNSAwIDEgMSAwIDUgMi41IDIuNSAwIDAgMSAwLTV6TTkgOGg0LjN2MmMuNy0xLjMgMi4yLTIuNCA0LjUtMi40IDQuMiAwIDUuMiAyLjcgNS4yIDYuNFYyMmgtNC41di03LjFjMC0xLjggMC0zLjYtMi4yLTMuNnMtMi44IDEuNy0yLjggMy41VjIySDl6Ii8+PC9zdmc+" alt="LinkedIn" /></a>
 <a href="mailto:waliu4574@gmail.com"><img src="https://img.shields.io/badge/Email-11212F?style=for-the-badge&logo=gmail&logoColor=00C9A7" alt="Email" /></a>
 <a href="https://www.codechef.com/users/wali_69"><img src="https://img.shields.io/badge/CodeChef-11212F?style=for-the-badge&logo=codechef&logoColor=00C9A7" alt="CodeChef" /></a>
@@ -36,6 +37,12 @@ public class WaliController {
     }
 }
 ```
+
+## My portfolio
+
+I built a 3D river in Bangladesh where I push the boat along as you scroll. **[Open my portfolio](https://wali-00.github.io/web-portfolio/)**
+
+<a href="https://wali-00.github.io/web-portfolio/"><img src="./assets/portfolio.jpg" alt="My portfolio: the name Wali Ullah floating on a river at sunrise, with me on a wooden boat" width="100%" /></a>
 
 ## Tech stack
 

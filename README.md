@@ -102,11 +102,11 @@ More C++ practice: <a href="https://github.com/Wali-00/code-chef-500-to-1000-rat
 
 | Repository | Language | Last push |
 | :--- | :--- | :--- |
+| [web-portfolio](https://github.com/Wali-00/web-portfolio) | JavaScript | 21 Dec 2026 |
+| [G3-Architects-Website](https://github.com/Wali-00/G3-Architects-Website) | HTML | 21 Dec 2026 |
 | [JavaScript](https://github.com/Wali-00/JavaScript) | JavaScript | 19 Dec 2026 |
 | [The-Peoples-Leader](https://github.com/Wali-00/The-Peoples-Leader) | TypeScript | 18 Dec 2026 |
 | [Python-Foundation](https://github.com/Wali-00/Python-Foundation) | HTML | 30 Nov 2026 |
-| [focus-sprint-study-planner](https://github.com/Wali-00/focus-sprint-study-planner) | HTML | 5 Nov 2026 |
-| [Nexa-Bank](https://github.com/Wali-00/Nexa-Bank) | JavaScript | 18 Oct 2026 |
 
 <!-- LATEST-WORK:END -->
 

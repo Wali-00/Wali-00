@@ -102,7 +102,7 @@ More C++ practice: <a href="https://github.com/Wali-00/code-chef-500-to-1000-rat
 
 | Repository | Language | Last push |
 | :--- | :--- | :--- |
-| [The-Peoples-Leader](https://github.com/Wali-00/The-Peoples-Leader) | TypeScript | 24 Dec 2026 |
+| [The-Peoples-Leader](https://github.com/Wali-00/The-Peoples-Leader) | TypeScript | 25 Dec 2026 |
 | [JavaScript](https://github.com/Wali-00/JavaScript) | JavaScript | 23 Dec 2026 |
 | [web-portfolio](https://github.com/Wali-00/web-portfolio) | JavaScript | 21 Dec 2026 |
 | [G3-Architects-Website](https://github.com/Wali-00/G3-Architects-Website) | HTML | 21 Dec 2026 |
